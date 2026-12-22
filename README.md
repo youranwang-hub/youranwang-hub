@@ -1,5 +1,4 @@
-<h1 align="center">Youran Wang</h1>
-<p align="center">Software Engineering Undergraduate</p>
+<h1 align="center">🤪Hi there！ I'm WangYouran</h1>
 <p align="center">English · <a href="https://github.com/youranwang-hub/youranwang-hub/blob/main/README.zh-CN.md">简体中文</a></p>
 
 ## Selected Projects
